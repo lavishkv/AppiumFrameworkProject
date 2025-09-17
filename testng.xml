@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Ecommerce Test Suite" parallel="false">
+
+    <listeners>
+        <listener class-name="utils.Listeners"></listener>
+    </listeners>
+    <!-- First test: EcommerceApp8 -->
+<!--
+    <test name="EcommerceApp8 Test">
+        <classes>
+            <class name="EcommerceApp8"/>
+        </classes>
+    </test>
+-->
+
+    <!-- Second test: EcommerceAppMultipleTest -->
+    <test name="EcommerceAppMultipleTest">
+        <classes>
+            <class name="EcommerceAppMultipleTest"/>
+        </classes>
+    </test>
+
+</suite>
